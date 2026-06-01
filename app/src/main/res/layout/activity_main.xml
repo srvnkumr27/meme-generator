@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Meme Generator"
+        android:textSize="28sp"
+        android:textStyle="bold"
+         />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:background="#DDDDDD"
+        android:scaleType="centerCrop"
+      />
+
+    <EditText
+        android:id="@+id/editTextTop"
+        android:layout_width="match_parent"
+        android:layout_height="67dp"
+        android:ems="10"
+        android:hint="Top Meme Text"
+        android:inputType="text"
+
+        />
+
+    <EditText
+        android:id="@+id/editTextBottom"
+        android:layout_width="match_parent"
+        android:layout_height="67dp"
+        android:ems="10"
+        android:hint="bottom Meme Text"
+        android:inputType="text"
+
+        />
+
+    <Button
+        android:id="@+id/btnUpload"
+        android:layout_width="383dp"
+        android:layout_height="60dp"
+        android:text="Upload Image" />
+
+    <Button
+        android:id="@+id/btnGenerate"
+        android:layout_width="381dp"
+        android:layout_height="67dp"
+        android:text="Generate Meme" />
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Meme" />
+
+</LinearLayout>
